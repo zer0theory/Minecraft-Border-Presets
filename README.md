@@ -14,22 +14,26 @@ A small NeoForge mod for Minecraft 1.21.1 that adds world-border size presets to
 
 Built for modpacks where world size is part of the intended progression/challenge, so players can pick a border size at world creation without manual setup.
 
+## How it works
+
+- Adds a border preset button and modal to the Create World screen.
+- Stores the selected preset for the new world.
+- Applies the preset to the Overworld border on server start (and also adjusts Nether/End borders accordingly).
+
 ## Mod Info
 
 - **Mod ID:** `border_presets`
 - **Version:** `1.0.0`
 - **Minecraft:** `1.21.1`
 - **Loader:** NeoForge `21.1+`
-- **License:** All Rights Reserved
-- **Author:** Sisyphus
-GitHub release notes (v1.0.0):
-## Border Presets v1.0.0
+- **License:** MIT
 
-Initial release.
+## Building
 
-- Adds **Small (10%)**, **Medium (30%)**, and **Large (default/vanilla)** world-border presets to the Minecraft 1.21.1 NeoForge Create World screen.
-- Shows the selected preset and border size during world creation.
+This project was reconstructed as a clean NeoForge 1.21.1 mod source project.
 
-**Minecraft:** 1.21.1  
-**Loader:** NeoForge 21.1+  
-**File:** `border_presets-1.0.0.jar`
+```bash
+./gradlew build
+```
+
+The built jar will be in `build/libs/`.

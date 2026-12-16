@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.sisyphus.borderpresets.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CreateWorldScreenMixin",
+    "CreateWorldScreenWorldTabMixin",
+    "GridLayoutTabAccessor",
+    "GridLayoutTabSyncMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

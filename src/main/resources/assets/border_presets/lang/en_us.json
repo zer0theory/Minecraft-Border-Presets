@@ -1,0 +1,13 @@
+{
+  "border_presets.preset.small": "Small (10%)",
+  "border_presets.preset.medium": "Medium (30%)",
+  "border_presets.preset.large": "Large (default)",
+  "border_presets.button": "World Border: %s - %s blocks",
+  "border_presets.tooltip": "Click to cycle Small, Medium, and Large. Large matches the vanilla world border size.",
+  "border_presets.modal.title": "Choose World Border Size",
+  "border_presets.modal.description": "Controls how far you must travel to the border.",
+  "border_presets.modal.description.line2": "Large is the vanilla default.",
+  "border_presets.modal.option": "%s - %s blocks",
+  "border_presets.modal.selected": "Selected: %s",
+  "border_presets.modal.continue": "Continue"
+}
